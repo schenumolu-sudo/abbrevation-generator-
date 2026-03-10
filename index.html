@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Abbrevation Converter </title>
+        <style>
+            body{
+    background-color: #53CBF3;
+}
+input{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: teal;
+    color: white;
+}
+button{
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: teal;
+    color: white;
+}
+        </style>
+    </head>
+    <body>
+        <center>
+        <h1> Abbrevation Converter </h1>
+        <label> Enter a string: </label>
+        <br>
+        <br>
+        <input type="text" id="text1">
+        <button onclick="abbConverter()"> Convert To Abbrevation </button>
+        <h2 id="ans"> </h2>
+        </center>
+        <script>
+            function abbConverter(){
+                let text = document.getElementById("text1").value;
+                let words = text.split(" ");
+                let abbrevation = "";
+                for(let i = 0; i < words.length; i++){
+                    if(words[i] !== ""){
+                        abbrevation += words[i][0].toUpperCase();
+                    }
+                }
+                document.getElementById("ans").innerHTML = abbrevation;
+            }
+        </script>
+    </body>
+</html>
